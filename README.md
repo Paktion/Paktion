@@ -22,13 +22,13 @@
 |---|---|---|
 | 🏆 | **Torq SOC Wars** (CTF) | Capture the flag |
 | 🥇 | **Lovable Startup Hackathon** | [chkpnt](https://chkpnt.co) |
-| 🥇 | **MakeOHI/O** | EchoVision, AI smart glasses for visually impaired users |
+| 🥇 | **MakeOHI/O** | [EchoVision](https://github.com/akuppa9/EchoVision), AI smart glasses for visually impaired users |
 | 🥈 | **HackOhio** | BreatheEasy, asthma severity prediction |
 | 🥈 | **BuckeyeCTF** | Capture the flag |
 | 🥉 | **ClaudeHacks** | [Pilot](https://github.com/Paktion/pilot) |
 | 💰 | **$6K Bluejay (YC) bug bounty** | Sole solver: autonomous multi-agent red-teaming of production voice AI agents |
 
-**Selected:** Meta's $1M Global AI Developer Hackathon (34K+ applicants) with [Hazmat](https://github.com/Paktion/hazmat) · Y Combinator's first robotics hackathon (1 of 125 teams) with Reparo
+**Selected:** Meta's $1M Global AI Developer Hackathon (34K+ applicants) with [Hazmat](https://github.com/Paktion/hazmat) · Y Combinator's first robotics hackathon (1 of 125 teams) with [Reparo](https://github.com/Sentiaus/Robo-Hackathon)
 
 ### 🔭 Featured projects
 
