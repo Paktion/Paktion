@@ -20,7 +20,7 @@
 
 | | Event | Project |
 |---|---|---|
-| 🏆 | **Torq SOC Wars** (CTF) | Capture the flag |
+| 🥇 | **Torq SOC Wars NYC** (CTF) | Capture the flag |
 | 🥇 | **Lovable Startup Hackathon** | [chkpnt](https://chkpnt.co) |
 | 🥇 | **MakeOHI/O** | [EchoVision](https://github.com/akuppa9/EchoVision), AI smart glasses for visually impaired users |
 | 🥈 | **HackOhio** | BreatheEasy, asthma severity prediction |
