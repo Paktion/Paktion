@@ -24,10 +24,10 @@
 
 ### 🧰 Tools I use
 
-**Languages:** Python · TypeScript · Swift · Rust · C · SQL
-**AI / ML:** LLM agents & orchestration · MCP · PyTorch · computer vision · RAG
-**Security:** Ghidra · IDA · Burp Suite · YARA · capa · reverse engineering
-**Apps & infra:** Next.js · React · SwiftUI · FastAPI · Docker · Vercel · Supabase
+- **Languages:** Python · TypeScript · Swift · Rust · C · SQL
+- **AI / ML:** LLM agents & orchestration · MCP · PyTorch · computer vision · RAG
+- **Security:** Ghidra · IDA · Burp Suite · YARA · capa · reverse engineering
+- **Apps & infra:** Next.js · React · SwiftUI · FastAPI · Docker · Vercel · Supabase
 
 ### 💼 Work with me
 
