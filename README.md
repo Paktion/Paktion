@@ -2,9 +2,11 @@
 
 **Software developer and security researcher.** I build AI agents and the tooling that keeps them honest.
 
+🚀 **Currently building [chkpnt](https://chkpnt.co):** a habit app where you tap a real-world NFC checkpoint to unlock your distracting apps. 1st place, Lovable Startup Hackathon.
+
 - 🤖 **AI agents & orchestration:** multi-agent systems, computer-use agents, and MCP servers that let models work with real software
 - 🛡️ **Security research (on my own time):** reverse engineering, malware analysis, AppSec, and security for LLM-based systems
-- 🧠 **Machine learning:** I've trained neural networks for vision and prediction tasks
+- 🧠 **Machine learning:** trained neural networks for CT scan segmentation (medical imaging), plus predictive models
 - 📱 **Apps:** iOS, web and full-stack products, from prototype to production
 
 🎓 B.S. Computer Science & Engineering, **The Ohio State University**, AI specialization · Dean's List
