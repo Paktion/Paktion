@@ -1,23 +1,40 @@
 ## Hi, I'm Athin 👋
 
-**Software developer and security researcher.** I build AI agents and the tooling that keeps them honest.
+**Software & security engineer.** I build AI agents and the tooling that keeps them honest.
 
-🚀 **Currently building [chkpnt](https://chkpnt.co):** a habit app where you tap a real-world NFC checkpoint to unlock your distracting apps. 1st place, Lovable Startup Hackathon.
+- 🛡️ **Now:** Cybersecurity Analyst Program at **Fiserv**. I built and shipped an agentic SOC platform on Google Security Operations that triages and closes SOC cases: **2,000+ cases at 100% accuracy**, well under SLA.
+- 🚀 **Building [chkpnt](https://chkpnt.co):** native iOS & Android apps that lock distracting apps until you tap a real-world NFC checkpoint. 1st place, Lovable Startup Hackathon.
+
+### What I work on
 
 - 🤖 **AI agents & orchestration:** multi-agent systems, computer-use agents, and MCP servers that let models work with real software
-- 🛡️ **Security research (on my own time):** reverse engineering, malware analysis, AppSec, and security for LLM-based systems
-- 🧠 **Machine learning:** trained neural networks for CT scan segmentation (medical imaging), plus predictive models
-- 📱 **Apps:** iOS, web and full-stack products, from prototype to production
+- 🔐 **Security research (on my own time):** reverse engineering, malware analysis, red-teaming AI agents, and security for LLM-based systems
+- 🧠 **Machine learning:** trained a 3D U-Net to segment anatomy in CT scans for ENT surgical planning (Wexner Medical Center), plus predictive models
+- 📱 **Apps:** iOS, Android, web and full-stack products, from prototype to production
 
 🎓 B.S. Computer Science & Engineering, **The Ohio State University**, AI specialization · Dean's List
 
 ---
 
+### 🏆 7× winner: hackathons, CTFs and a bug bounty
+
+| | Event | Project |
+|---|---|---|
+| 🏆 | **Torq SOC Wars** (CTF) | Capture the flag |
+| 🥇 | **Lovable Startup Hackathon** | [chkpnt](https://chkpnt.co) |
+| 🥇 | **MakeOHI/O** | EchoVision, AI smart glasses for visually impaired users |
+| 🥈 | **HackOhio** | BreatheEasy, asthma severity prediction |
+| 🥈 | **BuckeyeCTF** | Capture the flag |
+| 🥉 | **ClaudeHacks** | [Pilot](https://github.com/Paktion/pilot) |
+| 💰 | **$6K Bluejay (YC) bug bounty** | Sole solver: autonomous multi-agent red-teaming of production voice AI agents |
+
+**Selected:** Meta's $1M Global AI Developer Hackathon (34K+ applicants) with [Hazmat](https://github.com/Paktion/hazmat) · Y Combinator's first robotics hackathon (1 of 125 teams) with Reparo
+
 ### 🔭 Featured projects
 
 | Project | What it is |
 |---|---|
-| [**Hazmat**](https://github.com/Paktion/hazmat) | A malware-analysis agent that can't be talked out of its verdict. An "airlock" keeps text written by the sample away from the deciding model, so prompt injections in malware can't steer it. Built for the Meta Global AI Developer Hackathon. `Python` `Ghidra` `YARA` `multi-agent` |
+| [**Hazmat**](https://github.com/Paktion/hazmat) | A malware-analysis agent that can't be talked out of its verdict. An "airlock" keeps text written by the sample away from the deciding model, so prompt injections in malware can't steer it. `Python` `Ghidra` `YARA` `multi-agent` |
 | [**Pilot**](https://github.com/Paktion/pilot) | A macOS agent that operates your apps: a vision agent, planner and replanner, YAML skills, a scheduler, vector memory and a safety guard, exposed over MCP. `Swift` `Python` `computer-use` |
 | [**nvapi-profile-mcp**](https://github.com/Paktion/nvapi-profile-mcp) | MCP server that lets an AI read and tune NVIDIA driver settings per game, talking to the driver directly through NVAPI. `Python` `ctypes` `MCP` |
 | [**onshape-cad-mcp**](https://github.com/Paktion/onshape-cad-mcp) | MCP server that swaps Onshape assembly configurations while preserving mates and positions, built for vision-driven CAD agents. `Python` `MCP` `CAD` |
@@ -27,9 +44,9 @@
 ### 🧰 Tools I use
 
 - **Languages:** Python · TypeScript · Swift · Rust · C · SQL
-- **AI / ML:** LLM agents & orchestration · MCP · PyTorch · computer vision · RAG
-- **Security:** Ghidra · IDA · Burp Suite · YARA · capa · reverse engineering
-- **Apps & infra:** Next.js · React · SwiftUI · FastAPI · Docker · Vercel · Supabase
+- **AI / ML:** LLM agents & orchestration · Claude Agent SDK · MCP · PyTorch · computer vision · RAG
+- **Security:** Google SecOps · CrowdStrike Falcon · Ghidra · IDA · Burp Suite · YARA · reverse engineering
+- **Apps & infra:** Next.js · React · React Native · SwiftUI · FastAPI · Docker · Vercel · Supabase
 
 ### 💼 Work with me
 
